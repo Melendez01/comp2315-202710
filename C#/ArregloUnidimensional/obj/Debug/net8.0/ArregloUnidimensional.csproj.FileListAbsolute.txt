@@ -1,0 +1,15 @@
+/Users/karina/Documents/GitHub/comp2315-202710/C#/ArregloUnidimensional/bin/Debug/net8.0/ArregloUnidimensional
+/Users/karina/Documents/GitHub/comp2315-202710/C#/ArregloUnidimensional/bin/Debug/net8.0/ArregloUnidimensional.deps.json
+/Users/karina/Documents/GitHub/comp2315-202710/C#/ArregloUnidimensional/bin/Debug/net8.0/ArregloUnidimensional.runtimeconfig.json
+/Users/karina/Documents/GitHub/comp2315-202710/C#/ArregloUnidimensional/bin/Debug/net8.0/ArregloUnidimensional.dll
+/Users/karina/Documents/GitHub/comp2315-202710/C#/ArregloUnidimensional/bin/Debug/net8.0/ArregloUnidimensional.pdb
+/Users/karina/Documents/GitHub/comp2315-202710/C#/ArregloUnidimensional/obj/Debug/net8.0/ArregloUnidimensional.GeneratedMSBuildEditorConfig.editorconfig
+/Users/karina/Documents/GitHub/comp2315-202710/C#/ArregloUnidimensional/obj/Debug/net8.0/ArregloUnidimensional.AssemblyInfoInputs.cache
+/Users/karina/Documents/GitHub/comp2315-202710/C#/ArregloUnidimensional/obj/Debug/net8.0/ArregloUnidimensional.AssemblyInfo.cs
+/Users/karina/Documents/GitHub/comp2315-202710/C#/ArregloUnidimensional/obj/Debug/net8.0/ArregloUnidimensional.csproj.CoreCompileInputs.cache
+/Users/karina/Documents/GitHub/comp2315-202710/C#/ArregloUnidimensional/obj/Debug/net8.0/ArregloUnidimensional.sourcelink.json
+/Users/karina/Documents/GitHub/comp2315-202710/C#/ArregloUnidimensional/obj/Debug/net8.0/ArregloUnidimensional.dll
+/Users/karina/Documents/GitHub/comp2315-202710/C#/ArregloUnidimensional/obj/Debug/net8.0/refint/ArregloUnidimensional.dll
+/Users/karina/Documents/GitHub/comp2315-202710/C#/ArregloUnidimensional/obj/Debug/net8.0/ArregloUnidimensional.pdb
+/Users/karina/Documents/GitHub/comp2315-202710/C#/ArregloUnidimensional/obj/Debug/net8.0/ArregloUnidimensional.genruntimeconfig.cache
+/Users/karina/Documents/GitHub/comp2315-202710/C#/ArregloUnidimensional/obj/Debug/net8.0/ref/ArregloUnidimensional.dll
