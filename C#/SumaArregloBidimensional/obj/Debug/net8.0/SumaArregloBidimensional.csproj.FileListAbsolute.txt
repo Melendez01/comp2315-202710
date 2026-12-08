@@ -1,0 +1,15 @@
+/Users/karina/Documents/GitHub/comp2315-202710/C#/SumaArregloBidimensional/bin/Debug/net8.0/SumaArregloBidimensional
+/Users/karina/Documents/GitHub/comp2315-202710/C#/SumaArregloBidimensional/bin/Debug/net8.0/SumaArregloBidimensional.deps.json
+/Users/karina/Documents/GitHub/comp2315-202710/C#/SumaArregloBidimensional/bin/Debug/net8.0/SumaArregloBidimensional.runtimeconfig.json
+/Users/karina/Documents/GitHub/comp2315-202710/C#/SumaArregloBidimensional/bin/Debug/net8.0/SumaArregloBidimensional.dll
+/Users/karina/Documents/GitHub/comp2315-202710/C#/SumaArregloBidimensional/bin/Debug/net8.0/SumaArregloBidimensional.pdb
+/Users/karina/Documents/GitHub/comp2315-202710/C#/SumaArregloBidimensional/obj/Debug/net8.0/SumaArregloBidimensional.GeneratedMSBuildEditorConfig.editorconfig
+/Users/karina/Documents/GitHub/comp2315-202710/C#/SumaArregloBidimensional/obj/Debug/net8.0/SumaArregloBidimensional.AssemblyInfoInputs.cache
+/Users/karina/Documents/GitHub/comp2315-202710/C#/SumaArregloBidimensional/obj/Debug/net8.0/SumaArregloBidimensional.AssemblyInfo.cs
+/Users/karina/Documents/GitHub/comp2315-202710/C#/SumaArregloBidimensional/obj/Debug/net8.0/SumaArregloBidimensional.csproj.CoreCompileInputs.cache
+/Users/karina/Documents/GitHub/comp2315-202710/C#/SumaArregloBidimensional/obj/Debug/net8.0/SumaArregloBidimensional.sourcelink.json
+/Users/karina/Documents/GitHub/comp2315-202710/C#/SumaArregloBidimensional/obj/Debug/net8.0/SumaArregloBidimensional.dll
+/Users/karina/Documents/GitHub/comp2315-202710/C#/SumaArregloBidimensional/obj/Debug/net8.0/refint/SumaArregloBidimensional.dll
+/Users/karina/Documents/GitHub/comp2315-202710/C#/SumaArregloBidimensional/obj/Debug/net8.0/SumaArregloBidimensional.pdb
+/Users/karina/Documents/GitHub/comp2315-202710/C#/SumaArregloBidimensional/obj/Debug/net8.0/SumaArregloBidimensional.genruntimeconfig.cache
+/Users/karina/Documents/GitHub/comp2315-202710/C#/SumaArregloBidimensional/obj/Debug/net8.0/ref/SumaArregloBidimensional.dll
